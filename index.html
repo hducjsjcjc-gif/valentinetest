@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Наша История</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Vollkorn:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+  <div class="app">
+    <header class="top">
+      <h1 class="brand">Наша История</h1>
+      <div class="progress-wrap">
+        <div class="step-ind">Шаг <span id="step-num">1</span> из 6</div>
+        <div id="progress-hearts" class="progress-hearts" aria-hidden="true"></div>
+        <div class="progress"><div id="progress-bar" class="progress-bar-fill"></div></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Intro -->
+      <section class="view" data-index="0">
+        <h2 class="intro-title">Прогулка по воспоминаниям</h2>
+        <p class="intro-sub">Небольшая интерактивная история — нажмите, чтобы начать.</p>
+        <button id="start-btn" class="primary">Начать путешествие →</button>
+      </section>
+
+      <!-- Slides 1..5 (steps 1..5) -->
+      <section class="view" data-index="1">
+        <div class="card">
+          <div class="meta">1 / 5</div>
+          <h3 class="title">[ЗАМЕНИТЬ ТЕКСТ 1] Первая встреча</h3>
+          <p class="text">[ЗАМЕНИТЬ ТЕКСТ 2] Здесь кратко опишите, как вы впервые встретились. Три-четыре предложения, тёплый тон.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="2">
+        <div class="card">
+          <div class="meta">2 / 5</div>
+          <h3 class="title">[ЗАМЕНИТЬ ТЕКСТ 1] Наше первое свидание</h3>
+          <p class="text">[ЗАМЕНИТЬ ТЕКСТ 2] Опишите атмосферу первого свидания, мелкие детали и эмоции.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="3">
+        <div class="card">
+          <div class="meta">3 / 5</div>
+          <h3 class="title">[ЗАМЕНИТЬ ТЕКСТ 1] Самый смешной момент</h3>
+          <p class="text">[ЗАМЕНИТЬ ТЕКСТ 2] Расскажите забавную историю, которая всегда вызывает улыбку.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="4">
+        <div class="card">
+          <div class="meta">4 / 5</div>
+          <h3 class="title">[ЗАМЕНИТЬ ТЕКСТ 1] Что я ценю в тебе</h3>
+          <p class="text">[ЗАМЕНИТЬ ТЕКСТ 2] Несколько предложений про качества и маленькие привычки, которые вы любите.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <section class="view" data-index="5">
+        <div class="card">
+          <div class="meta">5 / 5</div>
+          <h3 class="title">[ЗАМЕНИТЬ ТЕКСТ 1] Почему ты особенный/особенная</h3>
+          <p class="text">[ЗАМЕНИТЬ ТЕКСТ 2] Личное признание — почему этот человек особенный для вас.</p>
+          <div class="actions"><button class="like">❤️ Мне нравится это воспоминание</button><button class="continue">Продолжить →</button></div>
+        </div>
+      </section>
+
+      <!-- Final question (after 6 steps) -->
+      <section class="view final" data-index="6">
+        <div class="card center">
+          <h2 class="final-ask">Будешь моей валентинкой?</h2>
+          <div class="final-actions">
+            <button id="yes-btn" class="yes">ДА</button>
+            <button id="no-btn" class="no">НЕТ</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- animation layer for hearts (DOM lightweight fallback) -->
+    <div id="particle-layer" aria-hidden="true"></div>
+
+    <!-- big centered SVG heart created dynamically -->
+    <div id="big-heart" class="big-heart" aria-hidden="true"></div>
+
+    <!-- Canvas for performant iOS-friendly particle effects -->
+    <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
